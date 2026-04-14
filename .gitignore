@@ -1,0 +1,6 @@
+﻿.env
+__pycache__/
+*.pyc
+results/classical_output.json
+results/bm25_index.pkl
+results.zip
