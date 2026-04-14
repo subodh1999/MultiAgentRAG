@@ -1,0 +1,11 @@
+{
+    "original_query": "Which policy areas do OECD, IMF, and WHO all highlight as critical for post-pandemic resilience and productivity growth?",
+    "language": "en",
+    "sub_queries": [
+        "Policy areas highlighted by OECD for post-pandemic resilience",
+        "Policy areas highlighted by IMF for post-pandemic resilience",
+        "Policy areas highlighted by WHO for post-pandemic resilience",
+        "Policy areas common between OECD, IMF, and WHO for post-pandemic resilience",
+        "Policy areas highlighted by all three (OECD, IMF, WHO) for productivity growth"
+    ]
+}

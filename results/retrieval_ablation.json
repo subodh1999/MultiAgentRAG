@@ -1,0 +1,62 @@
+{
+    "query": "Integrate findings from all reports to propose a unified AI-governance framework that balances innovation, employment protection, and health equity. Use advanced RAG retrieval with at least three reasoning hops.",
+    "alpha": 0.5,
+    "sparse_results_count": 10,
+    "dense_results_count": 10,
+    "combined_results_count": 5,
+    "sparse_scores_raw": {
+        "chunk_2168": 29.222066158991165,
+        "chunk_3369": 29.222066158991165,
+        "chunk_7830": 27.7771052159099,
+        "chunk_7057": 27.3345568603793,
+        "chunk_1757": 26.21527256225483,
+        "chunk_3952": 25.863498117735556,
+        "chunk_2751": 25.863498117735556,
+        "chunk_4542": 25.65975234233514,
+        "chunk_4740": 24.85769918003175,
+        "chunk_4529": 24.718297368302537
+    },
+    "dense_scores_raw": {
+        "chunk_7534": 0.584035873,
+        "chunk_7800": 0.581337,
+        "chunk_7851": 0.573933601,
+        "chunk_7522": 0.562962532,
+        "chunk_7452": 0.544120789,
+        "chunk_7676": 0.540177286,
+        "chunk_7550": 0.536994874,
+        "chunk_7537": 0.533508241,
+        "chunk_7523": 0.533275545,
+        "chunk_7532": 0.532966554
+    },
+    "sparse_scores_norm": {
+        "chunk_2168": 1.0,
+        "chunk_3369": 1.0,
+        "chunk_7830": 0.6791662693545307,
+        "chunk_7057": 0.580904485480201,
+        "chunk_1757": 0.33238278062746796,
+        "chunk_3952": 0.25427609689926334,
+        "chunk_2751": 0.25427609689926334,
+        "chunk_4542": 0.20903714595185813,
+        "chunk_4740": 0.030952257588671695,
+        "chunk_4529": 0.0
+    },
+    "dense_scores_norm": {
+        "chunk_7534": 1.0,
+        "chunk_7800": 0.9471527513417587,
+        "chunk_7851": 0.802185104524303,
+        "chunk_7522": 0.5873580965510814,
+        "chunk_7452": 0.2184136232558733,
+        "chunk_7676": 0.1411949902836965,
+        "chunk_7550": 0.07887945402209053,
+        "chunk_7537": 0.010606896872856536,
+        "chunk_7523": 0.0060504233471357855,
+        "chunk_7532": 0.0
+    },
+    "combined_scores": {
+        "chunk_2168": 0.5,
+        "chunk_7534": 0.5,
+        "chunk_3369": 0.5,
+        "chunk_7800": 0.47357637567087935,
+        "chunk_7851": 0.4010925522621515
+    }
+}

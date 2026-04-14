@@ -1,0 +1,35 @@
+# For Task 1: Ingestion & Pre-processing
+pdfplumber
+langchain
+spacy
+langchain-text-splitters
+
+# For Task 2: Topics & Embeddings
+scikit-learn
+pyLDAvis
+gensim
+matplotlib
+seaborn
+umap-learn
+
+# For Task 3 & 8: Retrieval
+rank-bm25
+pinecone
+sentence-transformers
+networkx
+colbert-ai
+transformers
+numpy
+
+
+# For Task 4 & 5: Planning & Synthesis
+langdetect
+langgraph
+
+# For Task 6: Verification
+# 'transformers' is already listed
+
+# Note: 'torch' is a dependency for transformers, sentence-transformers, etc.
+# Install it based on your system (CPU or GPU)
+# https://pytorch.org/get-started/locally/
+torch

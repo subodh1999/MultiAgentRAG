@@ -1,0 +1,179 @@
+[
+    {
+        "timestamp": "2025-11-13T22:51:29.621716",
+        "params": {
+            "alpha": 0.5,
+            "k": 5
+        },
+        "performance": {
+            "latency_ms": 15000,
+            "confidence": 0.25,
+            "alignment_rate": 0.0
+        },
+        "verification_metrics": {
+            "overall_metrics": {
+                "total_claims": 4,
+                "semantically_aligned": 0,
+                "factually_entailed": 1,
+                "alignment_rate": 0.0,
+                "entailment_rate": 0.25
+            },
+            "claim_by_claim": [
+                {
+                    "claim": "Mental health services and support",
+                    "source": "51fed7e9-en.pdf",
+                    "semantic_alignment": 0.6755079627037048,
+                    "factuality": "neutral",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": "\uf07c 35 table 2.3. policy options to strengthen mental health domain policy options governance accelerate the development and implementation of national policies and legislation for mental, neurological, and substance use (mnss) conditions in line with international human rights instruments. financing and increase government expenditure for mnss conditions while enabling a gradual shift of financial resources and staff services toward community-based care that includes mental health within general healthcare (as opposed to specialised institutions). this should encompass community mental health services and mental health services beyond the health sector, such as those provided by the social sector. interdisciplinary community-based mental health services should be offered across the life course, including through schools, outreach services, home care and support, primary healthcare, emergency care, community-based rehabilitation, and supported housing."
+                },
+                {
+                    "claim": "Equitable resilient health systems for accelerated recovery towards Universal Health Coverage (UHC) and health-related Sustainable Development Goals (SDGs)",
+                    "source": "51fed7e9-en.pdf",
+                    "semantic_alignment": 0.6350298523902893,
+                    "factuality": "neutral",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": "4 \uf07c pandemic has worsened mental health conditions across the region, amplified by socio-economic stresses, public health emergencies, humanitarian challenges including forced displacements, and the growing climate crisis. alarmingly, mental, neurological, and substance use disorders, alongside self-harm, account for a quarter of the years lived with disability in our region. this serves as a stark reminder of the urgent need to prioritise mental health services and support. building equitable resilient health systems for an accelerated and consistent recovery towards uhc and health-related sdgs as we look to the future, we see both opportunities and challenges. the lessons learned from the pandemic \u2013 in telemedicine, home-based care, health worker support, supply chain management, community engagement, and public-private partnerships \u2013 provide a foundation for innovation and improvement in our"
+                },
+                {
+                    "claim": "Investing in health system resilience",
+                    "source": "oecd_report.pdf",
+                    "semantic_alignment": 0.0,
+                    "factuality": "source_not_found",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": null
+                },
+                {
+                    "claim": "Streamlining regulations, lower market entry barriers, stronger competition, lower trade barriers, and training programs that respond to employers\u2019 demand for technical skills for productivity growth",
+                    "source": "d8814e8b-en.pdf",
+                    "semantic_alignment": 0.7570055723190308,
+                    "factuality": "entailment",
+                    "is_aligned": false,
+                    "is_entailed": true,
+                    "supporting_chunk": "productivity growth will require wide-ranging structural reforms, including further progress in streamlining regulations, lower market entry barriers, stronger competition, lower trade barriers, and training programmes that respond to employers\u2019 demand for technical skills. oecd economic outlook, volume 2024 issue 2 \u00a9 oecd 2024"
+                }
+            ]
+        }
+    },
+    {
+        "timestamp": "2025-11-13T22:53:58.624785",
+        "params": {
+            "alpha": 0.5,
+            "k": 5
+        },
+        "performance": {
+            "latency_ms": 15000,
+            "confidence": 0.25,
+            "alignment_rate": 0.0
+        },
+        "verification_metrics": {
+            "overall_metrics": {
+                "total_claims": 4,
+                "semantically_aligned": 0,
+                "factually_entailed": 1,
+                "alignment_rate": 0.0,
+                "entailment_rate": 0.25
+            },
+            "claim_by_claim": [
+                {
+                    "claim": "Mental health services and support",
+                    "source": "51fed7e9-en.pdf",
+                    "semantic_alignment": 0.6755079627037048,
+                    "factuality": "neutral",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": "\uf07c 35 table 2.3. policy options to strengthen mental health domain policy options governance accelerate the development and implementation of national policies and legislation for mental, neurological, and substance use (mnss) conditions in line with international human rights instruments. financing and increase government expenditure for mnss conditions while enabling a gradual shift of financial resources and staff services toward community-based care that includes mental health within general healthcare (as opposed to specialised institutions). this should encompass community mental health services and mental health services beyond the health sector, such as those provided by the social sector. interdisciplinary community-based mental health services should be offered across the life course, including through schools, outreach services, home care and support, primary healthcare, emergency care, community-based rehabilitation, and supported housing."
+                },
+                {
+                    "claim": "Equitable resilient health systems for accelerated recovery towards Universal Health Coverage (UHC) and health-related Sustainable Development Goals (SDGs)",
+                    "source": "51fed7e9-en.pdf",
+                    "semantic_alignment": 0.6350298523902893,
+                    "factuality": "neutral",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": "4 \uf07c pandemic has worsened mental health conditions across the region, amplified by socio-economic stresses, public health emergencies, humanitarian challenges including forced displacements, and the growing climate crisis. alarmingly, mental, neurological, and substance use disorders, alongside self-harm, account for a quarter of the years lived with disability in our region. this serves as a stark reminder of the urgent need to prioritise mental health services and support. building equitable resilient health systems for an accelerated and consistent recovery towards uhc and health-related sdgs as we look to the future, we see both opportunities and challenges. the lessons learned from the pandemic \u2013 in telemedicine, home-based care, health worker support, supply chain management, community engagement, and public-private partnerships \u2013 provide a foundation for innovation and improvement in our"
+                },
+                {
+                    "claim": "Investing in health system resilience",
+                    "source": "oecd_report.pdf",
+                    "semantic_alignment": 0.0,
+                    "factuality": "source_not_found",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": null
+                },
+                {
+                    "claim": "Streamlining regulations, lower market entry barriers, stronger competition, lower trade barriers, and training programs that respond to employers\u2019 demand for technical skills for productivity growth",
+                    "source": "d8814e8b-en.pdf",
+                    "semantic_alignment": 0.7570055723190308,
+                    "factuality": "entailment",
+                    "is_aligned": false,
+                    "is_entailed": true,
+                    "supporting_chunk": "productivity growth will require wide-ranging structural reforms, including further progress in streamlining regulations, lower market entry barriers, stronger competition, lower trade barriers, and training programmes that respond to employers\u2019 demand for technical skills. oecd economic outlook, volume 2024 issue 2 \u00a9 oecd 2024"
+                }
+            ]
+        }
+    },
+    {
+        "timestamp": "2025-11-13T22:55:38.383464",
+        "params": {
+            "alpha": 0.5,
+            "k": 5
+        },
+        "performance": {
+            "latency_ms": 15000,
+            "confidence": 0.25,
+            "alignment_rate": 0.0
+        },
+        "verification_metrics": {
+            "overall_metrics": {
+                "total_claims": 4,
+                "semantically_aligned": 0,
+                "factually_entailed": 1,
+                "alignment_rate": 0.0,
+                "entailment_rate": 0.25
+            },
+            "claim_by_claim": [
+                {
+                    "claim": "Mental health services and support",
+                    "source": "51fed7e9-en.pdf",
+                    "semantic_alignment": 0.6755079627037048,
+                    "factuality": "neutral",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": "\uf07c 35 table 2.3. policy options to strengthen mental health domain policy options governance accelerate the development and implementation of national policies and legislation for mental, neurological, and substance use (mnss) conditions in line with international human rights instruments. financing and increase government expenditure for mnss conditions while enabling a gradual shift of financial resources and staff services toward community-based care that includes mental health within general healthcare (as opposed to specialised institutions). this should encompass community mental health services and mental health services beyond the health sector, such as those provided by the social sector. interdisciplinary community-based mental health services should be offered across the life course, including through schools, outreach services, home care and support, primary healthcare, emergency care, community-based rehabilitation, and supported housing."
+                },
+                {
+                    "claim": "Equitable resilient health systems for accelerated recovery towards Universal Health Coverage (UHC) and health-related Sustainable Development Goals (SDGs)",
+                    "source": "51fed7e9-en.pdf",
+                    "semantic_alignment": 0.6350298523902893,
+                    "factuality": "neutral",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": "4 \uf07c pandemic has worsened mental health conditions across the region, amplified by socio-economic stresses, public health emergencies, humanitarian challenges including forced displacements, and the growing climate crisis. alarmingly, mental, neurological, and substance use disorders, alongside self-harm, account for a quarter of the years lived with disability in our region. this serves as a stark reminder of the urgent need to prioritise mental health services and support. building equitable resilient health systems for an accelerated and consistent recovery towards uhc and health-related sdgs as we look to the future, we see both opportunities and challenges. the lessons learned from the pandemic \u2013 in telemedicine, home-based care, health worker support, supply chain management, community engagement, and public-private partnerships \u2013 provide a foundation for innovation and improvement in our"
+                },
+                {
+                    "claim": "Investing in health system resilience",
+                    "source": "oecd_report.pdf",
+                    "semantic_alignment": 0.0,
+                    "factuality": "source_not_found",
+                    "is_aligned": false,
+                    "is_entailed": false,
+                    "supporting_chunk": null
+                },
+                {
+                    "claim": "Streamlining regulations, lower market entry barriers, stronger competition, lower trade barriers, and training programs that respond to employers\u2019 demand for technical skills for productivity growth",
+                    "source": "d8814e8b-en.pdf",
+                    "semantic_alignment": 0.7570055723190308,
+                    "factuality": "entailment",
+                    "is_aligned": false,
+                    "is_entailed": true,
+                    "supporting_chunk": "productivity growth will require wide-ranging structural reforms, including further progress in streamlining regulations, lower market entry barriers, stronger competition, lower trade barriers, and training programmes that respond to employers\u2019 demand for technical skills. oecd economic outlook, volume 2024 issue 2 \u00a9 oecd 2024"
+                }
+            ]
+        }
+    }
+]

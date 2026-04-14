@@ -1,0 +1,31 @@
+{
+    "query": "Which policy areas do OECD, IMF, and WHO all highlight as critical for post-pandemic resilience and productivity growth?",
+    "baseline_top_5_ids": [
+        "chunk_6470",
+        "chunk_3425",
+        "chunk_2224",
+        "chunk_8993",
+        "chunk_7361"
+    ],
+    "advanced_top_5_ids": [
+        "chunk_6470",
+        "chunk_8430",
+        "chunk_1533",
+        "chunk_1207",
+        "chunk_6508"
+    ],
+    "baseline_top_5_scores": [
+        0.5,
+        0.5,
+        0.5,
+        0.2995817363416256,
+        0.19173809368985706
+    ],
+    "advanced_top_5_scores": [
+        0.6137523651123047,
+        0.0734565258026123,
+        0.04074719548225403,
+        0.04074719175696373,
+        0.035802211612463
+    ]
+}
